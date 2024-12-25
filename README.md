@@ -62,7 +62,7 @@ Issuefy is a modern, easy-to-use issue tracker designed to simplify the manageme
 
 - &nbsp;🗃️&nbsp;&nbsp; Organized File and Folder Structure
 
-- &nbsp;🔑&nbsp;&nbsp; Credentials & OAuth Providers (Google & GitHub)
+- &nbsp;🔑&nbsp;&nbsp; Secure Auth using Credentials & OAuth Providers (Google & GitHub)
 
 - &nbsp;🔒&nbsp;&nbsp; Secure Password Reset
 
