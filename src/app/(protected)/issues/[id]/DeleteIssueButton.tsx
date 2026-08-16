@@ -2,7 +2,7 @@
 import {Spinner} from '@/components/Spinner';
 import {deleteIssue} from '@/server/actions/issues';
 import {AlertDialog, Button, Flex} from '@radix-ui/themes';
-import {isRedirectError} from 'next/dist/client/components/redirect';
+import {isRedirectError} from 'next/dist/client/components/redirect-error';
 import {useState} from 'react';
 import {MdDelete} from 'react-icons/md';
 
